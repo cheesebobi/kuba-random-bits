@@ -31,6 +31,9 @@ public class ModItems {
     public static final Item THERMALFOUNDATION_MATERIAL = registerItemWithGroup("thermalfoundation_material", new Item(new FabricItemSettings()));
     public static final Item THERMALFOUNDATION_TOOLHAMMER_PLATINUM = registerItemWithGroup("thermalfoundation_toolhammer_platinum", new Item(new FabricItemSettings()));
     public static final Item THERMALFOUNDATION_TOOLSWORD_PLATINUM = registerItemWithGroup("thermalfoundation_toolsword_platinum", new Item(new FabricItemSettings()));
+    public static final Item CONDUCT_MATTER = registerItemWithGroup("conduct_matter", new Item(new FabricItemSettings()));
+    public static final Item GOLD_BAND = registerItemWithGroup("gold_band", new Item(new FabricItemSettings()));
+    public static final Item REFINED_GOLD = registerItemWithGroup("refined_gold", new Item(new FabricItemSettings()));
 
     private static Item registerItem(String name, Item item) {
         Registry.register(Registries.ITEM, new Identifier(KubaRandomBits.MOD_ID, name), item);

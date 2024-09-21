@@ -15,5 +15,8 @@
   "item.kuba-random-bits.chisel_redstone": "Chisel Redstone",
   "item.kuba-random-bits.thermalfoundation_material": "Thermalfoundation Material",
   "item.kuba-random-bits.thermalfoundation_toolhammer_platinum": "Thermalfoundation Toolhammer Platinum",
-  "item.kuba-random-bits.thermalfoundation_toolsword_platinum": "Thermalfoundation Toolsword Platinum"
+  "item.kuba-random-bits.thermalfoundation_toolsword_platinum": "Thermalfoundation Toolsword Platinum",
+  "item.kuba-random-bits.conduct_matter": "Conduct Matter",
+  "item.kuba-random-bits.gold_band": "Gold Band",
+  "item.kuba-random-bits.refined_gold": "Refined Gold"
 }
