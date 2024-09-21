@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "kuba-random-bits:item/trinity_bomb_np237"
+  }
+}
